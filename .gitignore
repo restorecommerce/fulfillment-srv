@@ -16,6 +16,7 @@
 .project
 .settings
 .vscode/*
+.husky/*
 
 build
 dist
