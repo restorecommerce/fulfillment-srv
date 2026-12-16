@@ -237,7 +237,7 @@ export class FulfillmentService
     protected readonly fulfillmentTopic: Topic,
     protected readonly renderingTopic: Topic,
     db: DatabaseProvider,
-    protected readonly cfg: ServiceConfig,
+    readonly cfg: ServiceConfig,
     logger?: Logger,
     client_register = new ClientRegister(cfg, logger),
     protected readonly aggregator = new ResourceAggregator(cfg, logger, client_register),
